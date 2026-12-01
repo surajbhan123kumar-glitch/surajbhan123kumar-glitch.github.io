@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suraj Bhan Kumar | Personal Portfolio</title>
+  <meta name="description" content="The personal portfolio of Suraj Bhan Kumar — student and Taekwondo martial artist.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#10131c">
+  <style>
+    :root{--bg:#10131c;--panel:#191e2b;--text:#f2f4fa;--muted:#aab3c5;--accent:#a78bfa;--accent2:#67e8f9;--line:#30384b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#24234a 0,transparent 40%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+    .wrap{width:min(1000px,92%);margin:auto}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:18px;flex-wrap:wrap}
+    .logo{font-weight:800;letter-spacing:.08em}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    .hero{padding:90px 0 70px}.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.05;margin:15px 0 22px;letter-spacing:-.04em}
+    .intro{font-size:1.2rem;color:var(--muted);max-width:680px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 18px;border:1px solid var(--line);border-radius:999px;display:inline-block}
+    .primary{background:var(--accent);color:#161326;border-color:transparent;font-weight:700}
+    section{padding:48px 0}h2{font-size:1.8rem;margin:0 0 22px} .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:rgba(25,30,43,.86);border:1px solid var(--line);border-radius:20px;padding:22px}
+    .card h3{margin:0 0 10px}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted);font-size:.82rem;margin:5px 5px 0 0}
+    footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:.9rem}
+    .divider{height:1px;background:var(--line)}
+    @media(max-width:600px){.hero{padding:65px 0 40px}.links{gap:12px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="Main navigation">
+      <div class="logo">SURAJ BHAN KUMAR</div>
+      <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Interests</a><a href="#achievements">Achievements</a></div>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div class="eyebrow">Personal portfolio</div>
+      <h1>Hello, I'm<br><span style="color:var(--accent)">Suraj Bhan Kumar.</span></h1>
+      <p class="intro">I'm a student and martial artist who practices Taekwondo. This is my personal space to share my journey, interests, projects, and achievements.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="#about">About me</a></div>
+    </div>
+    <div class="divider"></div>
+    <section class="wrap" id="about">
+      <h2>About</h2>
+      <div class="card"><p>I'm Suraj Bhan Kumar, a student and Taekwondo martial artist. I value discipline, perseverance, continuous learning, and improving through practice. This website is a place to share my interests and accomplishments.</p></div>
+    </section>
+    <section class="wrap" id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid">
+        <article class="card"><h3>Project One</h3><p class="muted">Describe a project, what you made, and what you learned from it.</p><a href="#" aria-label="Project One link">Add project link →</a></article>
+        <article class="card"><h3>Project Two</h3><p class="muted">Add a second project, artwork, presentation, experiment, or useful contribution.</p><a href="#" aria-label="Project Two link">Add project link →</a></article>
+        <article class="card"><h3>Project Three</h3><p class="muted">Show another example of your work and a short explanation.</p><a href="#" aria-label="Project Three link">Add project link →</a></article>
+      </div>
+    </section>
+    <section class="wrap" id="skills">
+      <h2>Interests & skills</h2>
+      <div class="card"><span class="tag">Technology</span><span class="tag">Creative work</span><span class="tag">Learning</span><span class="tag">Problem solving</span><p class="muted">Replace these tags with interests and skills you actually have or are currently learning.</p></div>
+    </section>
+    <section class="wrap" id="achievements">
+      <h2>Achievements & learning</h2>
+      <div class="grid">
+        <article class="card"><h3>Achievement / certificate</h3><p class="muted">Add an achievement or course completion (optional).</p></article>
+        <article class="card"><h3>Currently learning</h3><p class="muted">Mention a subject, skill, or project you are exploring now.</p></article>
+      </div>
+    </section>
+    <section class="wrap" id="links">
+      <h2>Find me online</h2>
+      <div class="card"><p>Link only to public profiles you are comfortable sharing.</p><p><a href="#" rel="me">Profile link</a> · <a href="#" rel="me">Another profile</a></p></div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year">2026</span> Suraj Bhan Kumar · Personal portfolio</div></footer>
+</body>
+</html>
